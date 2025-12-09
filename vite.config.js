@@ -10,5 +10,5 @@ export default defineConfig({
       },
     }),
   ],
-  base: "/jsx-01/",
+  base: "/react-hw-01-jsx/",
 });
